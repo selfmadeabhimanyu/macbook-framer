@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  serverExternalPackages: ['@sparticuz/chromium', 'playwright-core', 'playwright'],
   turbopack: {
     rules: {
       "*.css": {
